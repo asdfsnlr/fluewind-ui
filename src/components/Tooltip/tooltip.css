@@ -1,0 +1,61 @@
+@reference '../../assets/main.css';
+/****************************************************
+    * Tooltips
+ ****************************************************/
+/* New floating tooltip surface for Teleport-based placement */
+.tooltip-surface {
+    @apply z-40 invisible opacity-0 transition-opacity duration-150
+    p-2 text-xs leading-tight text-white min-w-40 w-auto
+    whitespace-nowrap rounded-sm shadow-lg pointer-events-none;
+}
+.tooltip-surface[data-pos="top"] { @apply translate-y-0; }
+.tooltip-surface[data-pos="bottom"] { @apply translate-y-0; }
+.tooltip-surface[data-pos="left"] { @apply translate-x-0; }
+.tooltip-surface[data-pos="right"] { @apply translate-x-0; }
+
+/* Explicit open state toggled by component */
+.tooltip-open {
+    @apply visible opacity-100;
+}
+
+/* Legacy in-component positioning classes kept for backward compatibility (no longer used) */
+.tooltip {
+    @apply z-30 absolute invisible group-hover:visible
+    opacity-0 group-hover:opacity-100 transition duration-500
+    p-2 text-xs leading-tight text-white min-w-40 w-auto
+    text-wrap whitespace-nowrap rounded-sm shadow-lg;
+}
+.tooltip-right {
+    @apply left-[calc(100%+0.5rem)] top-1/2 -translate-y-1/2;
+}
+.tooltip-left {
+    @apply right-[calc(100%+0.5rem)] top-1/2 -translate-y-1/2;
+}
+.tooltip-top {
+    @apply left-1/2 -translate-x-1/2 bottom-[calc(100%+0.5rem)];
+}
+.tooltip-bottom {
+    @apply left-1/2 -translate-x-1/2 top-[calc(100%+0.5rem)];
+}
+
+.tooltip-primary {
+    @apply bg-fluent-900;
+}
+.tooltip-secondary {
+    @apply bg-gray-900;
+}
+.tooltip-danger {
+    @apply bg-red-900;
+}
+.tooltip-warning {
+    @apply bg-orange-900;
+}
+.tooltip-info {
+    @apply bg-cyan-900;
+}
+.tooltip-success {
+    @apply bg-green-900;
+}
+.tooltip-important {
+    @apply bg-slate-900;
+}

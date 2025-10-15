@@ -1,0 +1,59 @@
+@reference '../../assets/main.css';
+/****************************************************
+ * Checkboxes
+ ****************************************************/
+.checkbox-primary {
+    @apply accent-fluent-500 dark:accent-fluent-500;
+}
+.checkbox-secondary {
+    @apply accent-gray-500 dark:accent-gray-500;
+}
+.checkbox-warning {
+    @apply accent-orange-500 dark:accent-orange-500;
+}
+.checkbox-danger {
+    @apply accent-red-500 dark:accent-red-500;
+}
+.checkbox-success {
+    @apply accent-green-500 dark:accent-green-500;
+}
+.checkbox-info {
+    @apply accent-cyan-500 dark:accent-cyan-500;
+}
+.checkbox-important {
+    @apply accent-gray-500 dark:accent-gray-500;
+}
+
+/****************************************************
+ * Switches
+ ****************************************************/
+.switch {
+    @apply mx-2 relative flex cursor-pointer items-center
+    rounded-full bg-gray-300 dark:bg-slate-800 px-0.5 outline-gray-400 transition-colors
+    before:rounded-full before:bg-white before:shadow before:transition-transform
+    before:duration-300 peer-checked:before:translate-x-full
+    peer-focus-visible:outline peer-focus-visible:outline-offset-2
+    peer-focus-visible:outline-gray-400
+
+}
+.switch-primary {
+    @apply peer-checked:bg-fluent-500;
+}
+.switch-secondary {
+    @apply peer-checked:bg-gray-500
+}
+.switch-warning {
+    @apply peer-checked:bg-orange-500;
+}
+.switch-danger {
+    @apply peer-checked:bg-red-500;
+}
+.switch-success {
+    @apply peer-checked:bg-green-500;
+}
+.switch-info {
+    @apply peer-checked:bg-cyan-500;
+}
+.switch-important {
+    @apply peer-checked:bg-gray-500;
+}

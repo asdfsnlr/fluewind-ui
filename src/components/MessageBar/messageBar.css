@@ -1,0 +1,30 @@
+@reference '../../assets/main.css';
+/****************************************************
+    * Message Bars
+****************************************************/
+.message-bar {
+    @apply fixed top-0 left-0 right-0 z-40 shadow-lg py-1 px-2 w-full
+    font-semibold leading-tight border-b-2 transition-all duration-600;
+}
+.message-bar-show {
+    @apply opacity-100 visible transform translate-y-0;
+}
+.message-bar-hide {
+    @apply opacity-0 invisible transform -translate-y-100;
+}
+.message-bar-success {
+    @apply bg-green-300 text-green-950 border-green-600
+    backdrop-blur-sm opacity-95;
+}
+.message-bar-warning {
+    @apply bg-orange-300 text-orange-950 border-orange-600
+    backdrop-blur-sm opacity-95;
+}
+.message-bar-info {
+    @apply bg-cyan-300 text-cyan-950 border-cyan-600
+    backdrop-blur-sm opacity-95;
+}
+.message-bar-error {
+    @apply bg-red-300 text-red-950 border-red-600
+    backdrop-blur-sm opacity-95;
+}

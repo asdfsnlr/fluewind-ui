@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+    @apply dark:bg-black bg-white dark:text-white text-black;
+}
+body {
+    @apply transition-colors duration-300;
+}
+
+@theme {
+    --color-fluent-50: oklch(0.968 0.011 252.087);
+    --color-fluent-100: oklch(0.94 0.022 248.067);
+    --color-fluent-200: oklch(0.883 0.049 242.768);
+    --color-fluent-300: oklch(0.788 0.094 243.598);
+    --color-fluent-400: oklch(0.688 0.138 245.053);
+    --color-fluent-500: oklch(0.609 0.155 248.338);
+    --color-fluent-600: oklch(0.523 0.149 251.813);
+    --color-fluent-700: oklch(0.445 0.125 251.792);
+    --color-fluent-800: oklch(0.398 0.103 250.298);
+    --color-fluent-900: oklch(0.354 0.087 251.309);
+    --color-fluent-950: oklch(0.27 0.065 253.349);
+}

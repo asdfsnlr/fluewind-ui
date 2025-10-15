@@ -1,0 +1,19 @@
+@reference '../../assets/main.css';
+/****************************************************
+ * Avatars
+ ****************************************************/
+.avatar {
+    @apply rounded-full;
+}
+.avatar-hover {
+    @apply hover:z-10 hover:scale-110 transform duration-100
+    cursor-pointer;
+}
+.avatar-text {
+    @apply flex items-center justify-center font-semibold rounded-full;
+}
+
+.stack-limit {
+    @apply rounded-full flex items-center -ml-3 z-30 justify-center
+    font-bold bg-white text-gray-800 ring-2 ring-gray-200;
+}

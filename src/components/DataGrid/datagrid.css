@@ -1,0 +1,168 @@
+@reference '../../assets/main.css';
+/****************************************************
+ * Data Grid
+ ****************************************************/
+.datagrid-container {
+    @apply w-full;
+}
+
+.search-container {
+    @apply mx-2 w-full flex items-center justify-between gap-2;
+}
+
+.controls-container {
+    @apply flex justify-between items-center gap-3 m-2;
+}
+
+/****************************************************
+ * Page Size Selector
+ ****************************************************/
+.page-size-container {
+    @apply flex items-center justify-start mb-4 gap-2;
+}
+
+.page-size-wrapper {
+    @apply flex items-center gap-2;
+}
+
+.page-size-label {
+    @apply text-gray-600 dark:text-gray-400;
+}
+
+.page-size-label-bottom {
+    @apply text-slate-600 dark:text-slate-400;
+}
+
+.page-size-select {
+    @apply border border-gray-300 dark:border-gray-600 rounded-md bg-white dark:bg-gray-700
+    text-gray-700 dark:text-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.page-size-select-bottom {
+    @apply border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700
+    text-slate-700 dark:text-slate-300 focus:outline-none focus:ring focus:ring-slate-500;
+}
+
+/****************************************************
+ * Paginator
+ ****************************************************/
+.pagination-container {
+    @apply flex items-center justify-end mb-3 gap-1 sm:gap-2 text-slate-700 dark:text-slate-200;
+}
+
+.pagination-text {
+    @apply inline-flex items-center rounded-full bg-gray-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-3 py-0.5 text-xs font-medium border border-gray-200 dark:border-slate-600;
+}
+
+/****************************************************
+ * Table
+ ****************************************************/
+.table-wrapper {
+    @apply overflow-x-auto relative shadow-md;
+}
+
+.table-base {
+    @apply w-full text-left text-gray-500 dark:text-gray-400;
+}
+
+.table-header {
+    @apply text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400;
+}
+
+.table-header-cell {
+    @apply relative;
+}
+
+.header-content {
+    @apply flex items-center justify-between;
+}
+
+.sortable-header {
+    @apply cursor-pointer hover:text-gray-900 dark:hover:text-white select-none;
+}
+
+.header-icons {
+    @apply flex items-center gap-1;
+}
+
+.sort-icon {
+    @apply w-4 h-4 cursor-pointer;
+}
+
+.sort-icon-active {
+    @apply text-blue-500;
+}
+
+.sort-icon-inactive {
+    @apply text-gray-400 hover:text-gray-600;
+}
+
+.filter-icon {
+    @apply w-4 h-4 cursor-pointer;
+}
+
+.filter-icon-active {
+    @apply text-blue-500;
+}
+
+.filter-icon-inactive {
+    @apply text-gray-400 hover:text-gray-600;
+}
+
+.table-row {
+    @apply bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600;
+}
+
+/****************************************************
+ * Bottom Controls
+ ****************************************************/
+.bottom-controls {
+    @apply flex justify-between items-center gap-1 p-2;
+}
+
+/****************************************************
+ * Filter DropDown
+ ****************************************************/
+.filter-dropdown {
+    @apply text-xs bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-600 shadow-lg flex flex-col;
+}
+
+.filter-dropdown-header {
+    @apply p-3 border-b border-gray-200 dark:border-gray-600 flex-shrink-0 bg-white dark:bg-gray-800 rounded-t-lg;
+}
+
+.filter-dropdown-header-content {
+    @apply flex justify-between items-center mb-3;
+}
+
+.filter-dropdown-title {
+    @apply text-sm font-medium text-gray-700 dark:text-gray-300;
+}
+
+.filter-dropdown-close {
+    @apply text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors;
+}
+
+.filter-dropdown-search {
+    @apply relative;
+}
+
+.filter-dropdown-list {
+    @apply flex-1 overflow-y-auto p-1 min-h-0;
+}
+
+.filter-dropdown-item {
+    @apply flex items-center p-2 hover:bg-gray-50 dark:hover:bg-gray-700 rounded cursor-pointer transition-colors;
+}
+
+.filter-dropdown-empty {
+    @apply p-4 text-sm text-gray-500 text-center;
+}
+
+.filter-dropdown-footer {
+    @apply p-3 border-t border-gray-200 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded-b-lg flex-shrink-0;
+}
+
+.filter-dropdown-actions {
+    @apply flex justify-end;
+}

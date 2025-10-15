@@ -1,0 +1,161 @@
+@reference '../../assets/main.css';
+
+/****************************************************
+ * Ripple Effect
+ ****************************************************/
+
+.btn-ripple {
+    @apply relative overflow-hidden;
+}
+
+.btn-ripple .ripple-circle {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ripple-animation 0.3s linear;
+    pointer-events: none;
+}
+
+.btn-ripple .ripple-circle.light-ripple {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.btn-ripple .ripple-circle.dark-ripple {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+
+
+/****************************************************
+ * Buttons & Links
+ ****************************************************/
+.btn {
+    @apply px-2 py-1 font-light text-white dark:text-black hover:cursor-pointer
+    transition-all duration-350;
+}
+.btn-primary {
+    @apply text-white bg-fluent-600
+    border border-white dark:border-black;
+}
+.btn-primary-hover {
+    @apply hover:bg-fluent-700;
+}
+.btn-primary-pressed {
+    @apply active:bg-fluent-800 active:border-black active:dark:border-white;
+}
+.btn-primary-disabled {
+    @apply disabled:bg-gray-200 disabled:text-gray-400 disabled:dark:bg-slate-700 disabled:dark:text-slate-400
+    disabled:border-none disabled:cursor-not-allowed;
+}
+.btn-secondary {
+    @apply bg-white text-black
+    border border-gray-200;
+}
+.btn-secondary-hover {
+    @apply hover:bg-gray-100;
+}
+.btn-secondary-pressed {
+    @apply active:bg-gray-200;
+}
+.btn-secondary-disabled {
+    @apply disabled:bg-gray-100 disabled:text-gray-300
+    disabled:cursor-not-allowed;
+}
+.btn-outline {
+    @apply bg-transparent text-black dark:text-white border border-gray-200
+    outline-none;
+}
+.btn-outline-hover {
+    @apply hover:border-gray-300 disabled:hover:border-gray-200;
+}
+.btn-outline-pressed {
+    @apply active:border-gray-400;
+}
+.btn-outline-disabled {
+    @apply disabled:bg-transparent divide-gray-100
+    disabled:cursor-not-allowed;
+}
+.btn-subtle {
+    @apply bg-transparent text-gray-400;
+}
+.btn-subtle-hover {
+    @apply hover:bg-gray-100 hover:dark:bg-slate-700;
+}
+.btn-subtle-pressed {
+    @apply active:bg-gray-200 active:dark:bg-slate-800 active:dark:text-slate-300;
+}
+.btn-subtle-disabled {
+    @apply disabled:bg-transparent disabled:text-gray-300 disabled:dark:bg-slate-900
+    disabled:cursor-not-allowed;
+}
+.btn-danger {
+    @apply bg-red-600 text-white border border-white dark:border-black;
+}
+.btn-danger-hover {
+    @apply hover:bg-red-700;
+}
+.btn-danger-pressed {
+    @apply active:border-black active:dark:border-white active:bg-red-800;
+}
+.btn-danger-disabled {
+    @apply disabled:bg-red-100 disabled:text-red-300 disabled:border-none
+    disabled:cursor-not-allowed;
+}
+.btn-success {
+    @apply bg-green-600 text-white border border-white dark:border-black;
+}
+.btn-success-hover {
+    @apply hover:bg-green-700;
+}
+.btn-success-pressed {
+    @apply active:border-black active:dark:border-white active:bg-green-800;
+}
+.btn-warning {
+    @apply bg-orange-600 text-white border border-white dark:border-black;
+}
+.btn-warning-hover {
+    @apply hover:bg-orange-700;
+}
+.btn-warning-pressed {
+    @apply active:border-black active:dark:border-white active:bg-orange-800;
+}
+.btn-info {
+    @apply bg-cyan-600 text-white border border-white dark:border-black;
+}
+.btn-info-hover {
+    @apply hover:bg-cyan-700;
+}
+.btn-info-pressed {
+    @apply active:border-black active:dark:border-white active:bg-cyan-800;
+}
+.btn-important {
+    @apply bg-gray-900 text-white border border-white dark:border-black;
+}
+.btn-important-hover {
+    @apply hover:bg-gray-950;
+}
+.btn-important-pressed {
+    @apply active:border-black active:dark:border-white active:bg-gray-800;
+}
+.btn-link {
+    @apply bg-transparent text-fluent-500
+    disabled:bg-transparent disabled:text-gray-500
+    disabled:cursor-not-allowed
+}
+.btn-link-hover {
+    @apply hover:text-fluent-900;
+}
+.btn-link-pressed {
+    @apply active:text-fluent-900;
+}
+.btn-link-disabled {
+    @apply disabled:bg-transparent disabled:text-gray-500
+    disabled:cursor-not-allowed;
+}

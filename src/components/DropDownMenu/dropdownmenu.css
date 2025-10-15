@@ -1,0 +1,50 @@
+@reference '../../assets/main.css';
+/****************************************************
+ * Dropdown
+ ****************************************************/
+.dropdown {
+    @apply absolute w-max max-w-[20rem] origin-top-left
+    text-gray-700 dark:text-slate-100
+    bg-white dark:bg-slate-800 shadow-lg border border-gray-200 dark:border-slate-700
+    invisible opacity-0 transition-all duration-200;
+}
+.dropdown-show {
+    @apply visible opacity-100;
+}
+/* Horizontal alignment relative to trigger */
+.drop-left { @apply left-0; }
+.drop-right { @apply right-0; }
+/* Vertical placement relative to trigger */
+.dropdown-down { @apply top-full mt-1; }
+.dropdown-up { @apply bottom-full mb-1; }
+
+.dropdown-hover-primary {
+    @apply hover:bg-fluent-500 hover:text-white;
+}
+.dropdown-hover-secondary {
+    @apply hover:bg-gray-100 dark:hover:bg-slate-700 dark:hover:text-slate-100;
+}
+.dropdown-hover-danger {
+    @apply hover:bg-red-500 hover:text-white;
+}
+.dropdown-hover-waring {
+    @apply hover:bg-orange-500 hover:text-white;
+}
+.dropdown-hover-info {
+    @apply hover:bg-cyan-500 hover:text-white;
+}
+.dropdown-hover-success {
+    @apply hover:bg-green-500 hover:text-white;
+}
+.dropdown-hover-important {
+    @apply hover:bg-gray-500 hover:text-white;
+}
+.dropdown-hover-link {
+    @apply hover:bg-gray-50 hover:text-fluent-700 dark:hover:bg-slate-700 dark:hover:text-fluent-400;
+}
+.dropdown-hover-subtle {
+    @apply hover:bg-gray-50 hover:text-gray-500 dark:hover:bg-slate-700 dark:hover:text-slate-300;
+}
+.dropdown-hover-outline {
+    @apply hover:bg-gray-100 hover:text-gray-700 dark:hover:bg-slate-700 dark:hover:text-slate-200;
+}

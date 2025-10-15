@@ -1,0 +1,108 @@
+@reference '../../assets/main.css';
+/***********************************************
+    * Selector
+***********************************************/
+.selector {
+    @apply relative w-full cursor-default bg-white dark:bg-slate-900 py-1.5 pl-3 pr-10 text-left
+    text-slate-900 dark:text-slate-100 shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700
+    sm:text-sm sm:leading-6 cursor-pointer;
+}
+.selector-label {
+    @apply text-sm font-normal leading-tight text-slate-500 dark:text-white;
+}
+.selector-list {
+    @apply absolute z-10 mt-1 max-h-56 w-full overflow-auto bg-white dark:bg-slate-800 py-1
+    text-base text-slate-900 dark:text-slate-100 shadow-lg ring-1 ring-slate-200 dark:ring-slate-700
+    focus:outline-none sm:text-sm
+    invisible transition-all opacity-0 duration-200;
+}
+.selector-list-show {
+    @apply visible opacity-100;
+}
+.selector-focus-primary {
+    @apply focus:ring-2 focus:ring-fluent-600;
+}
+.selector-focus-secondary {
+    @apply focus:ring-2 focus:ring-slate-600;
+}
+.selector-focus-danger {
+    @apply focus:ring-2 focus:ring-red-600;
+}
+.selector-focus-warning {
+    @apply focus:ring-2 focus:ring-orange-600;
+}
+.selector-focus-success {
+    @apply focus:ring-2 focus:ring-green-600;
+}
+.selector-focus-info {
+    @apply focus:ring-2 focus:ring-cyan-600;
+}
+.selector-focus-important {
+    @apply focus:ring-2 focus:ring-gray-600;
+}
+
+/***********************************************
+    * Combo box caret
+***********************************************/
+.selector-caret {
+    @apply pointer-events-none absolute inset-y-0 right-0 ml-3 flex
+    items-center pr-1.5;
+}
+.selector-caret-svg-primary {
+    @apply h-5 w-5 text-fluent-600 dark:text-fluent-400;
+}
+.selector-caret-svg-secondary {
+    @apply h-5 w-5 text-slate-600 dark:text-slate-300;
+}
+.selector-caret-svg-danger {
+    @apply h-5 w-5 text-red-600 dark:text-red-400;
+}
+.selector-caret-svg-warning {
+    @apply h-5 w-5 text-orange-600 dark:text-orange-400;
+}
+.selector-caret-svg-success {
+    @apply h-5 w-5 text-green-600 dark:text-green-400;
+}
+.selector-caret-svg-info {
+    @apply h-5 w-5 text-cyan-600 dark:text-cyan-400;
+}
+.selector-caret-svg-important {
+    @apply h-5 w-5 text-gray-600 dark:text-gray-300;
+}
+
+/***********************************************
+    * Combo box items
+***********************************************/
+.selector-item {
+    @apply relative cursor-default select-none py-2 pl-3 pr-9 text-slate-900 dark:text-slate-100
+    hover:text-white;
+}
+.selector-item-hover-primary {
+    @apply hover:bg-fluent-400;
+}
+.selector-item-hover-secondary {
+    @apply hover:bg-gray-400;
+}
+.selector-item-hover-danger {
+    @apply hover:bg-red-400;
+}
+.selector-item-hover-warning {
+    @apply hover:bg-orange-400;
+}
+.selector-item-hover-success {
+    @apply hover:bg-green-400;
+}
+.selector-item-hover-info {
+    @apply hover:bg-cyan-400;
+}
+.selector-item-hover-important {
+    @apply hover:bg-slate-500;
+}
+
+.selector-item-selected-primary {}
+.selector-item-selected-secondary {}
+.selector-item-selected-danger {}
+.selector-item-selected-warning {}
+.selector-item-selected-success {}
+.selector-item-selected-info {}
+.selector-item-selected-important {}

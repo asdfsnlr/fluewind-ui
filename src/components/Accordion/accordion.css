@@ -1,0 +1,30 @@
+@reference '../../assets/main.css';
+/***********************************************
+    * Accordion
+***********************************************/
+.accordion-title {
+    @apply flex justify-start items-center gap-1 w-full cursor-pointer p-1;
+}
+.accordion-title-bg {
+    @apply bg-slate-50 hover:bg-slate-100 dark:bg-slate-600 dark:hover:bg-slate-700;
+}
+.accordion-title-underlined {
+    @apply border-b-1 border-b-gray-300 dark:bg-gray-600 dark:border-b-white;
+}
+.accordion-content {
+    @apply flex justify-start items-center w-full py-1 px-2 mt-2 overflow-hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
+}
+.accordion-content-show {
+    @apply opacity-100 visible;
+    max-height: 300px;
+    transition: max-height 0.2s ease-in, opacity 0.2s ease-in, padding 0.2s ease-in;
+}
+.accordion-content-hide {
+    @apply opacity-0;
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    transition: max-height 0.2s ease-out, opacity 0.2s ease-out, padding 0.2s ease-out;
+}
